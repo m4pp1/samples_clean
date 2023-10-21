@@ -1,0 +1,8 @@
+https://polyhaven.com/textures/terrain
+cc0 license: https://polyhaven.com/about-contact
+
+- only kept diffuse and normal for now
+- normal maps were exr
+  - ran through xnview, convert to png (tinyexr doesn't recognise compresion 8)
+  - then used paint.net CodeLab/Gamma.cs to fix gamma
+    looking at a histogram the modal average was ~0.7 rather than being in the middle

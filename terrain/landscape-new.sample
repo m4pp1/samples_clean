@@ -1,0 +1,48 @@
+# CC0 assets
+[main]
+text=Terrain: CC0
+
+[landscape]
+heightmap=samples_clean/terrain/heightmaps/Rocky Land and Rivers/HeightMap.jpg
+
+mudMask=samples_clean/terrain/mud.png
+startRock=0.6
+
+#sun=samples_clean/terrain/sun/sun-texture-seamless.jpg
+sun=samples_clean/terrain/sun/sun.png
+
+#cullable=samples_clean/models/cube/normal/cube.fbx
+cullable=base/cube.dae
+
+[water]
+roughnessMask=base/white.png # no mask
+forcedSeaLevel=0.2
+
+surface=samples_clean/terrain/water/surface/surface.png
+normalMaps=samples_clean/terrain/water/normals/water_normal_layer0.png,samples_clean/terrain/water/normals/water_normal_layer1.png
+normalMap=samples_clean/terrain/water 0340normal.png # unused with current ifdefs
+
+[terrain.layer] # sand
+diffuse=samples_clean/terrain/ground/coast_sand_01_4k.blend/coast_sand_01_diff_4k.jpg
+normals=samples_clean/terrain/ground/coast_sand_01_4k.blend/normal.jpg
+tiling=1.0
+
+[terrain.layer] # grass
+diffuse=samples_clean/terrain/ground/aerial_grass_rock_4k.blend/aerial_grass_rock_diff_4k.jpg
+normals=samples_clean/terrain/ground/aerial_grass_rock_4k.blend/normal.jpg
+tiling=0.4
+
+[terrain.layer] # rock
+diffuse=samples_clean/terrain/ground/rocks_ground_05_4k.blend/rocks_ground_05_diff_4k.jpg
+normals=samples_clean/terrain/ground/rocks_ground_05_4k.blend/normal.jpg
+tiling=0.4
+
+[terrain.layer] # snow
+diffuse=samples_clean/terrain/ground/snow_02_4k.blend/snow_02_diff_4k.jpg
+normals=samples_clean/terrain/ground/snow_02_4k.blend/normal.jpg
+tiling=1.0
+
+[terrain.layer] # mud
+diffuse=samples_clean/terrain/ground/brown_mud_dry_4k.blend/brown_mud_dry_diff_4k.jpg
+normals=samples_clean/terrain/ground/brown_mud_dry_4k.blend/normal.jpg
+tiling=3.0

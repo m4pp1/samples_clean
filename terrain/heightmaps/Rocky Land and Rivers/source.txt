@@ -1,0 +1,2 @@
+see readme.pdf for source
+used util/exr2tga to auto-level it, then converted to jpg
