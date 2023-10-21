@@ -1,0 +1,9 @@
+[main]
+scale=0.01
+pos=8.66, 2.85, 0.49 # we don't support pos any more, just keeping it for ref
+rot=-3.14,0,0
+ambient=0.3
+orbit=false
+
+[mesh]
+file=sponza.obj
