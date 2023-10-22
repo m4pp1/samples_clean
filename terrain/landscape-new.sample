@@ -11,7 +11,7 @@ startRock=0.6
 #sun=samples_clean/terrain/sun/sun-texture-seamless.jpg
 sun=samples_clean/terrain/sun/sun.png
 
-#cullable=samples_clean/models/cube/normal/cube.fbx
+#cullable=samples_dirty/models/cube/normal/cube.fbx
 cullable=base/cube.dae
 
 [water]
