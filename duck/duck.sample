@@ -1,0 +1,14 @@
+# https://sketchfab.com/3d-models/rubber-duck-09beba2fa834415f89734b21376fd886
+# "Rubber duck" (https://skfb.ly/orWo9) by samene is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+[main]
+text=cc0 duck
+scale=30
+rot=-1, 0, 0.2
+
+[mesh]
+file=model.dae
+
+[materialpatch]
+name=lambert1
+diffuse=textures/lambert1_albedo.jpg
+normal=textures/lambert1_normal.png
