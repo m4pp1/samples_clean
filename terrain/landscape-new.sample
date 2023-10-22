@@ -12,7 +12,7 @@ startRock=0.6
 sun=samples_clean/terrain/sun/sun.png
 
 #cullable=samples_dirty/models/cube/normal/cube.fbx
-cullable=base/cube.dae
+#cullable=base/cube.dae
 
 [water]
 roughnessMask=base/white.png # no mask
@@ -46,3 +46,31 @@ tiling=1.0
 diffuse=samples_clean/terrain/ground/brown_mud_dry_4k.blend/brown_mud_dry_diff_4k.jpg
 normals=samples_clean/terrain/ground/brown_mud_dry_4k.blend/normal.jpg
 tiling=3.0
+
+# TL
+[mesh]
+rootfile=base/cube.dae
+pos=5,0,5
+cull=20
+fade=10
+
+# TR
+[mesh]
+rootfile=base/cube.dae
+pos=5,0,-5
+cull=20
+fade=10
+
+# BL
+[mesh]
+rootfile=base/cube.dae
+pos=-5,0,5
+cull=20
+fade=10
+
+# BR
+[mesh]
+rootfile=base/cube.dae
+pos=-5,0,-5
+cull=20
+fade=10
