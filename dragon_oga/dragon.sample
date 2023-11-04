@@ -1,0 +1,17 @@
+# cc0 dragon from https://opengameart.org/content/cethiels-dragon-3d
+# Copyright/Attribution Notice: Not required. If you want, credit Cethiel and Drummyfish.
+[main]
+text=cc0 dragon
+#scale=30
+#rot=-1, 0, 0.2
+
+[mesh]
+file=dragon.dae
+#anim=dragon_idle.dae
+anim=dragon_walk.dae
+#anim=dragon_die.dae
+
+#[materialpatch]
+#name=lambert1
+#diffuse=textures/lambert1_albedo.jpg
+#normal=textures/lambert1_normal.png
